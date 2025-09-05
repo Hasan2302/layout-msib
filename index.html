@@ -1,115 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Portofolio - Hasanudin</title>
 </head>
-<body>
-  <header>
-    <div>Portfolio Website • Frontend & Web Developer</div>
-    <h1>HASANUDIN</h1>
-    <div>📍 Depok, Indonesia • ✉️ hasanudin151002@gmail.com</div>
-  </header>  
+<frameset rows="20%,*,12%" border="2">
+  <frame src="header.html" name="headerFrame" scrolling="no" noresize>
 
-  <nav>
-    <a href="mystudies.html">My Study</a>
-    <a href="index.html">Home</a>
-    <a href="galeri.html">Gallery</a>
-  </nav>
+  <frameset cols="20%,60%,20%" border="2">
+    <frame src="left.html" name="leftFrame">
+    <frame src="home.html" name="mainFrame">
+    <frame src="right.html" name="rightFrame">
+  </frameset>
 
-  <div class="container">
-    <div class="left-col">
-      <div class="card">
-        <h3>List Social Media</h3>
-        <img src="https://images.unsplash.com/photo-1567532935988-6191412871e8?w=600" alt="Kate">
-        <p>some of my friends that you can follow..</p>
-        <ul style="list-style: square;">
-          <li><a href="https://www.instagram.com/syawalazmii/">@Syawal Azmi</a></li>
-          <li><a href="https://www.instagram.com/ikhsan.raa/">@Ichan</a></li>
-          <li><a href="https://www.instagram.com/zakiifauzi/">@Uzii_</a></li>
-          <li><a href="https://www.instagram.com/lisa_humairoh/">@Lisa Humairoh</a></li>
-          <li><a href="https://www.instagram.com/nnurul6/">@Uyg.ie</a></li>
-        </ul>
-        
-      </div>
-      <div class="card-left">
-        <h3>Social Media Circle</h3>
-        <p>Find more of my social media friends, discover and follow their daily activities.</p>
-        <h3><a href="https://www.instagram.com/sannnnrise/" target="_blank" class="btn">Show More >></a></h3>
-      </div>
-    </div>
-
-    <div class="main-article">
-      <img src="https://images.unsplash.com/photo-1610214241498-1c7ab3fb16fc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bXklMjBqb3VybmV5JTIwcmV0cm98ZW58MHx8MHx8fDA%3D" alt="Article image">
-      <h2>My <em>Journey</em></h2>
-      
-      <p><strong>Hasanudin</strong> – Front End & Web Developer dengan pengalaman lebih dari <strong>3,5 tahun</strong> di bidang pengembangan web. Berasal dari Depok, Indonesia.</p>
-      
-      <p>
-        <strong>About Me:</strong><br>
-        Saya memiliki passion dalam membangun dan mengoptimalkan antarmuka pengguna website/aplikasi. Terbiasa bekerja dalam tim menggunakan tools modern seperti <em>React, Next.js, Tailwind CSS</em>, serta berpengalaman dengan <em>API integration, Git</em>, dan pengembangan UI/UX yang responsif.
-      </p>
-      
-      <p>
-        <strong>Experience:</strong><br>
-        - Frontend Developer di <em>Ciptadra Softindo</em> (2021 – 2025)<br>
-        - Pengalaman sebagai Lead Team Website (6 bulan)<br>
-        - Terlibat dalam implementasi fitur baru, debugging, optimasi performa, dan kolaborasi dengan backend.
-      </p>
-    
-      <p>
-        <strong>Education:</strong><br>
-        - STT Terpadu Nurul Fikri (Sistem Informasi, 2023 – Present)<br>
-        - SMK Negeri 1 Depok (Rekayasa Perangkat Lunak, 2017 – 2021)
-      </p>
-    
-      <p>
-        <strong>Skills:</strong><br>
-        HTML5 • CSS • JavaScript • React • Next.js • TailwindCSS • Responsive Design • C# • CMS • Git
-      </p>
-    
-      <p><small>Contact: hasanudin151002@gmail.com • +62 8818-145-329</small></p>
-    </div>    
-
-    <aside class="sidebar">
-      <div class="card">
-        <h3>Contact Me</h3>
-        <p>Have questions or would like to collaborate? Please contact me via email.</p>
-        <a href="mailto:hsannndn@gmail.com" class="btn">SEND EMAIL</a>
-      </div>      
-
-      <div class="card">
-        <fieldset style="border:2px solid #a30021; padding:10px;">
-          <legend style="font-weight:bold; text-transform:uppercase; color:#a30021;">Fullstack Learning</legend>
-          <ul style="list-style: square; padding-left:20px;">
-            <li><a href="https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer" target="_blank">Frontend Basics (HTML, CSS, JS)</a></li>
-            <li><a href="https://react.dev/learn" target="_blank">React Documentation</a></li>
-            <li><a href="https://nodejs.org/en/docs" target="_blank">Node.js Guide</a></li>
-            <li><a href="https://expressjs.com/en/starter/installing.html" target="_blank">Express.js Tutorial</a></li>
-            <li><a href="https://www.mongodb.com/docs/" target="_blank">MongoDB Docs</a></li>
-          </ul>
-        </fieldset>
-      </div>
-
-      <div class="card">
-        <h3>My Portofolio</h3>
-        <p>Some of the projects I have worked on as a Frontend Developer include company websites and React/Next.js based applications.</p>
-        <a href="https://www.canva.com/design/DAGlWc1lZ9Q/0VggkcuJ77otM3OW0l2ppw/edit" target="_blank" class="btn">Let's Check</a>
-      </div>
-      
-      <div class="card">
-        <h3>Career Goals</h3>
-        <p>I want to continue growing as a Frontend Developer, learning new technologies, and contributing to a dynamic team.</p>
-      </div>      
-
-    </aside>
-  </div>
-
-  <footer>
-    &copy; 2025 Hasanudin • All Rights Reserved
-  </footer>
-
-</body>
+  <frame src="footer.html" name="footerFrame" scrolling="no" noresize>
+</frameset>
 </html>
